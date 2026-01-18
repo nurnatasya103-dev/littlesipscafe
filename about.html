@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>About Us - Little Sips Café</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header> 
+    <div class="navbar-top"></div>
+ <nav class="navbar">
+        <div class="logo">Little Sips <span>Café</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero-banner">
+  <div class="hero-content">
+    <h1 style="color: white;"><strong>ABOUT US</strong></h1>
+  </div>
+</section>
+
+<div class="music-wrapper">
+    <button id="musicBtn">♫ Play Music</button>
+
+    <audio id="bgMusic">
+        <source src="audio/song.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+
+<section class="about-section">
+    <div class="about-container">
+        
+        <div class="about-text">
+            <h3>About <i>Little Sips Café</i></h3>
+            <p>Established in 2024 as a small café concept, Little Sips Café was created with the aim of becoming a comforting everyday destination for drink and dessert lovers. We offer a wide variety of handcrafted beverages, from warm and soothing classics to refreshing drinks, all carefully prepared to suit different tastes and moods. The aim of Little Sips Café is to create a ‘cozy’ environment where customers can have conversations filled with meaning or just take a pause from daily activities.</p>
+
+            <p>For Little Sips Café, experience and quality correlate. Every drink is made from ingredients in a way that each experience is similar in terms of satisfaction. Be it to gain a moment of peace for relaxation, meeting friends for a fun moment, or a study environment in which one can enjoy his or her drink of choice, the ultimate goal is for Little Sips Café to be recognized as a source in which a simple experience of escape is assured.</p>
+        </div>
+
+        <div class="about-image">
+            <img src="image/cafe.jpg" id="gambar" alt="Image of Cafe">
+        
+        <div class="button-row-under-photo">
+                <button type="button" class="cafe-btn" onclick="mygambar(1)">Click Here</button>
+                <button type="button" class="cafe-btn" onclick="mygambar(4)">Click Here</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+    function mygambar(z) {
+        var pict; 
+        if (z == 1) {
+            pict = "image/cafe.jpg";
+        } else {
+            pict = "image/latteart.jpg";
+        }
+        document.getElementById('gambar').src = pict;
+    }
+</script>
+
+</div>
+
+<center><h2>About Little Sips</h2></center>
+<center><p>For Little Sips Café, experience and quality correlate. Every drink is made with ingredients to ensure satisfaction and a moment of peace.</p></center>
+
+
+<div class="vm-wrapper">
+    <div class="vm-box">
+        <h4>Our Vision</h4>
+        <p>The vision of creating a beloved neighborhood café, which builds a sense of community through quality drinks, delicious pastries, and experience-driven values.</p>
+    </div>
+
+    <div class="vm-box">
+        <h4>Our Mission</h4>
+        <ul>
+            <li>To provide and serve a variety of drinks and homemade dessert specialties made from the finest ingredients.</li>
+            <li>To ensure that there is a conducive atmosphere for the diverse clientele.</li>
+            <li>To offer courteous service that makes each customer feel valued.</li>
+        </ul>
+    </div>
+</div>
+
+<section class="ads-section">
+    <div class="ads-viewport">
+        <div class="ads-track">
+            <div class="ad-card">
+                <img src="image/drink1.jpg" alt="Promo 1">
+            </div>
+            <div class="ad-card">
+                <img src="image/pastries1.jpg" alt="Promo 2">
+            </div>
+            <div class="ad-card">
+                <img src="image/drink2.jpg" alt="Promo 3">
+            </div>
+            <div class="ad-card">
+                <img src="image/pastries2.jpg" alt="Promo 4">
+            </div>
+            <div class="ad-card">
+                <img src="image/drink3.jpg" alt="Promo 5">
+            </div>
+            
+            <div class="ad-card"><img src="image/drink1.jpg"></div>
+            <div class="ad-card"><img src="image/pastries1.jpg"></div>
+            <div class="ad-card"><img src="image/drink2.jpg"></div>
+            <div class="ad-card"><img src="image/pastries2.jpg"></div>
+            <div class="ad-card"><img src="image/drink3.jpg"></div>
+        </div>
+    </div>
+</section>
+
+<script>
+ {
+  alert("Special Offer! \n Enjoy 10% off your first visit to Little Sips Café")
+ }
+</script>
+
+<footer class="footer">
+     <p>© 2026 Little Sips Café </p>
+</footer>
+
+<script>
+    const btn = document.getElementById("musicBtn");
+    const music = document.getElementById("bgMusic");
+
+    btn.addEventListener("click", () => {
+        if (music.paused) {
+            music.play();
+            btn.textContent = "❚❚ Pause Music";
+        } else {
+            music.pause();
+            btn.textContent = "♫ Play Music";
+        }
+    });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menu - Little Sips Café</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header> 
+    <nav class="navbar">
+        <div class="logo">Little Sips <span>Café</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html" class="active">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="menu-page">
+    <div class="menu-title-container">
+        <h1 class="menu-main-title">MENU</h1><br>
+        <p style="font-family: Helvetica;" class="menu-subtitle"><strong>Drinks</strong></p>
+    </div>
+
+    <div class="menu-categories">
+        <button class="cat-btn active" onclick="openCategory(event, 'coffee')">Coffee</button>
+        <button class="cat-btn" onclick="openCategory(event, 'non-coffee')">Non-Coffee</button>
+        <button class="cat-btn" onclick="openCategory(event, 'matcha')">Matcha</button>
+        <button class="cat-btn" onclick="openCategory(event, 'refreshing')">Refreshing</button>
+    </div>
+
+    <div id="coffee" class="tab-content active">
+        <div class="slider-wrapper">
+            <button class="slider-arrow left" onclick="slideLeft(this)">
+                 <i class="fas fa-chevron-left"></i>
+            </button>
+
+        <div class="horizontal-slider">
+            <div class="drink-card"><div class="drink-img-box"><img src="image/coffee1.png" alt="Coffee"></div><div class="drink-info"><h3 class="item-name">Cloud Latte</h3><p class="item-details">Cold / Hot</p><p class="item-price">RM9.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/coffee2.png" alt="Coffee"></div><div class="drink-info"><h3 class="item-name">Americano</h3><p class="item-details">Cold / Hot</p><p class="item-price">RM 8.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/coffee3.png" alt="Coffee"></div><div class="drink-info"><h3 class="item-name">Spanish Latte</h3><p class="item-details">Cold / Hot</p><p class="item-price">RM11.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/coffee4.png" alt="Coffee"></div><div class="drink-info"><h3 class="item-name">Mocha</h3><p class="item-details">Cold / Hot</p><p class="item-price">RM12.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/coffee5.png" alt="Coffee"></div><div class="drink-info"><h3 class="item-name">Macchiato</h3><p class="item-details">Cold / Hot</p><p class="item-price">RM9.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/coffee6.png" alt="Coffee"></div><div class="drink-info"><h3 class="item-name">Caramel Macchiato</h3><p class="item-details">Frape</p><p class="item-price">RM11.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/coffee7.jpg" alt="Coffee"></div><div class="drink-info"><h3 class="item-name">Hazelnut Latte</h3><p class="item-details">Cold / Hot</p><p class="item-price">RM11.90</p></div></div>
+        </div>
+
+            <button class="slider-arrow right" onclick="slideRight(this)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <div id="non-coffee" class="tab-content">
+        <div class="slider-wrapper">
+            <button class="slider-arrow left" onclick="slideLeft(this)">
+                 <i class="fas fa-chevron-left"></i>
+            </button>
+
+        <div class="horizontal-slider">
+            <div class="drink-card"><div class="drink-img-box"><img src="image/non1.png" alt="Non-Coffee"></div><div class="drink-info"><h3 class="item-name">Chocolate Bliss</h3><p class="item-details">Frape</p><p class="item-price">RM12.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/non2.png" alt="Non-Coffee"></div><div class="drink-info"><h3 class="item-name">Strawberry Dream</h3><p class="item-details">Frape</p><p class="item-price">RM13.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/non3.png" alt="Non-Coffee"></div><div class="drink-info"><h3 class="item-name">Oreo Cookies</h3><p class="item-details">Frape</p><p class="item-price">RM12.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/non4.png" alt="Non-Coffee"></div><div class="drink-info"><h3 class="item-name">Creamy Mango</h3><p class="item-details">Frape</p><p class="item-price">RM13.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/non5.png" alt="Non-Coffee"></div><div class="drink-info"><h3 class="item-name">Smooth Avocado</h3><p class="item-details">Frape</p><p class="item-price">RM10.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/non6.png" alt="Non-Coffee"></div><div class="drink-info"><h3 class="item-name">Blue Berry</h3><p class="item-details">Frape</p><p class="item-price">RM10.90</p></div></div>
+        </div>
+
+        <button class="slider-arrow right" onclick="slideRight(this)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="matcha" class="tab-content">
+
+        <div class="horizontal-slider">
+            <div class="drink-card"><div class="drink-img-box"><img src="image/matcha1.jpg" alt="Matcha"></div><div class="drink-info"><h3 class="item-name">Matcha Latte</h3><p class="item-details">Cold / Hot</p><p class="item-price">RM10.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/matcha2.jpg" alt="Matcha"></div><div class="drink-info"><h3 class="item-name">Matcha Strawberry</h3><p class="item-details">Cold</p><p class="item-price">RM12.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/matcha3.jpg" alt="Matcha"></div><div class="drink-info"><h3 class="item-name">Matcho</h3><p class="item-details">Cold</p><p class="item-price">RM12.90</p></div></div>
+        </div>
+
+    </div>
+
+    <div id="refreshing" class="tab-content">
+
+        <div class="horizontal-slider">
+            <div class="drink-card"><div class="drink-img-box"><img src="image/spark1.png" alt="Sparkling"></div><div class="drink-info"><h3 class="item-name">Lemon Fizz</h3><p class="item-details">Cold</p><p class="item-price">RM6.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/spark2.png" alt="Sparkling"></div><div class="drink-info"><h3 class="item-name">Blue Lagoon</h3><p class="item-details">Cold</p><p class="item-price">RM6.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/spark3.png" alt="Sparkling"></div><div class="drink-info"><h3 class="item-name">Blush Berry Mint</h3><p class="item-details">Cold</p><p class="item-price">RM6.90</p></div></div>
+            <div class="drink-card"><div class="drink-img-box"><img src="image/spark4.png" alt="Sparkling"></div><div class="drink-info"><h3 class="item-name">Passion Mojito</h3><p class="item-details">Cold</p><p class="item-price">RM6.90</p></div></div>
+        </div>
+
+    </div>
+
+</main>
+<section class="dessert-section">
+    <div class="menu-title-container">
+        <h2 style= "color: #8d6e63;" "font-family:Georgia" class="section-divider">Dessert & Pastry</h2>
+    </div><br>
+
+    <div class="dessert-grid">
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake1.jpg" alt="Dessert"></div>
+            <div class="item-info">
+                <h3 class="item-name">Strawberry Cake</h3>
+                <p class="item-details">Slice</p>
+                <p class="item-price">RM13.90</p>
+            </div>
+        </div>
+
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake2.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Burn Cheese Cake</h3><p class="item-details">Slice</p><p class="item-price">RM13.90</p></div>
+        </div>
+
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake3.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Chocolate Cake</h3><p class="item-details">Slice</p><p class="item-price">RM12.90</p></div>
+        </div>
+
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake4.jpg" alt="Dessert">
+        </div>
+            <div class="item-info"><h3 class="item-name">Red Velvet Cake</h3><p class="item-details">Slice</p><p class="item-price">RM12.90</p></div>
+        </div>
+
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake5.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Cromboloni</h3><p class="item-details">1 pieces</p><p class="item-price">RM14.90</p></div>
+        </div>
+
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake6.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Macarons</h3><p class="item-details">Set of 4</p><p class="item-price">RM15.90</p></div>
+        </div>
+
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake7.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Brownies</h3><p class="item-details">Slice</p><p class="item-price">RM10.90</p></div>
+        </div>
+
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake8.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Tiramisu</h3><p class="item-details">Slice</p><p class="item-price">Rm13.90</p></div>
+        </div>
+
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake9.png" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Soft Cookies</h3><p class="item-details">1 pieces</p><p class="item-price">RM8.90</p></div>
+        </div>
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake10.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Portuguese Egg Tart</h3><p class="item-details">1 pieces</p><p class="item-price">RM4.90</p></div>
+        </div>
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake11.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Croissant</h3><p class="item-details">1 pieces</p><p class="item-price">RM7.90</p></div>
+        </div>
+        <div class="dessert-card">
+            <div class="dessert-img-box"><img src="image/cake12.jpg" alt="Dessert"></div>
+            <div class="item-info"><h3 class="item-name">Banana Crepe</h3><p class="item-details">1 pieces</p><p class="item-price">Rm10.90</p></div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Little Sips Café</p>
+</footer>
+
+<script>
+function openCategory(evt, catName) {
+    var i, tabcontent, catbtns;
+    tabcontent = document.getElementsByClassName("tab-content");
+    for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+        tabcontent[i].classList.remove("active");
+    }
+    catbtns = document.getElementsByClassName("cat-btn");
+    for (i = 0; i < catbtns.length; i++) {
+        catbtns[i].classList.remove("active");
+    }
+    document.getElementById(catName).style.display = "block";
+    document.getElementById(catName).classList.add("active");
+    evt.currentTarget.classList.add("active");
+}
+</script>
+
+<script>
+/* ===== ADDED: SLIDER ARROW FUNCTION ===== */
+
+function slideLeft(btn) {
+    const slider = btn.parentElement.querySelector('.horizontal-slider');
+    slider.scrollBy({
+        left: -300,
+        behavior: 'smooth'
+    });
+}
+
+function slideRight(btn) {
+    const slider = btn.parentElement.querySelector('.horizontal-slider');
+    slider.scrollBy({
+        left: 300,
+        behavior: 'smooth'
+    });
+}
+</script>
+
+
+</body>
+</html>
